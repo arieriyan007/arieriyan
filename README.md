@@ -52,6 +52,9 @@ Website portfolio pribadi menggunakan HTML, CSS, dan JavaScript.
 🔹 **Aplikasi Kepegawaian Rumah Sakit SIMPEG**  
 Aplikasi SIMPEG menggunakan Laravel 13 dan Filament.
 
+🔹 **Viewer PACS Radiologi**  
+PACS Radiologi Rumah Sakit menggunakan vue.js + typescript + tailwind.
+
 ---
 
 ### 🌐 Portfolio
