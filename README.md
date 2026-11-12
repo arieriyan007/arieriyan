@@ -23,6 +23,8 @@ Saat ini saya sering mengerjakan project:
 - PHP
 - JavaScript
 - HTML & CSS
+- Laravel
+- Vue (TypeScript)
 
 **Database**
 - MySQL
